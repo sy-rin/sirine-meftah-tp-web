@@ -1,15 +1,63 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pierre Feuille Ciseaux</title>
+
+    <title>Pierre - Feuille - Ciseaux</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <h1>Pierre - Feuille - Ciseaux</h1>
+    <header>
+        <h1>✊ Pierre - ✋ Feuille - ✌️ Ciseaux</h1>
+        <p>Joue contre l'ordinateur !</p>
+    </header>
 
-    <p>Bienvenue dans mon jeu !</p>
+    <main>
+
+        <section class="game">
+
+            <h2>Choisis ton arme</h2>
+
+            <div class="choices">
+
+                <button class="choice" data-choice="pierre">
+                    ✊ Pierre
+                </button>
+
+                <button class="choice" data-choice="feuille">
+                    ✋ Feuille
+                </button>
+
+                <button class="choice" data-choice="ciseaux">
+                    ✌️ Ciseaux
+                </button>
+
+            </div>
+
+            <div id="result">
+                Fais ton premier choix !
+            </div>
+
+            <div class="score">
+
+                <p>Joueur : <span id="player-score">0</span></p>
+
+                <p>Ordinateur : <span id="computer-score">0</span></p>
+
+            </div>
+
+            <button id="reset">Réinitialiser</button>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
 
 </body>
-</html> 
+</html>

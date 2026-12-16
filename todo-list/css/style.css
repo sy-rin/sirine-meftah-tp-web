@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+    color: #333;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    background: #9b4568;
+    color: white;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 50px 20px;
+}
+
+.todo-container {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #9b4568;
+    margin-bottom: 25px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #e0b2c5;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#addBtn {
+    padding: 13px 20px;
+    background: #9b4568;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background: #71334e;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 25px;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #fff0f5;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.task-actions button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.complete-btn {
+    background: #d7eadb;
+    color: #285b35;
+}
+
+.delete-btn {
+    background: #f5c6d5;
+    color: #71334e;
+}
+
+#emptyMessage {
+    margin-top: 25px;
+    color: #999;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .todo-container {
+        padding: 25px 15px;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    #addBtn {
+        width: 100%;
+    }
+}

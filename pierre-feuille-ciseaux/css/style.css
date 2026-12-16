@@ -1,15 +1,17 @@
-h2 {
-    color: #9b4568;
-    margin-bottom: 25px;
+ background: #71334e;
 }
 
-/* Responsive */
 @media (max-width: 600px) {
     header h1 {
-        font-size: 23px;
+        font-size: 22px;
     }
 
-    main {
-        padding: 30px 15px;
+    .score {
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    .choice {
+        width: 100%;
     }
 }

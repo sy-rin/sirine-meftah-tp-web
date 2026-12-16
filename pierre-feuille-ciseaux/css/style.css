@@ -1,0 +1,15 @@
+h2 {
+    color: #9b4568;
+    margin-bottom: 25px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        padding: 30px 15px;
+    }
+}

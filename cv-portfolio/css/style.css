@@ -370,3 +370,30 @@ footer {
     }
 }
 
+/* MODE SOMBRE */
+
+body.dark-mode {
+    background-color: #302522;
+    color: #fff0ed;
+}
+
+body.dark-mode header,
+body.dark-mode .info-card,
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode #contact-form {
+    background-color: #49332d;
+    color: white;
+}
+
+body.dark-mode .nav-links a,
+body.dark-mode .section-title,
+body.dark-mode .info-card h3,
+body.dark-mode .project-card h3 {
+    color: #f5dede;
+}
+
+body.dark-mode .logo {
+    color: #f5dede;
+}
+
